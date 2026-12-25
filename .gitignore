@@ -1,0 +1,14 @@
+
+# Compiled executable
+main.exe
+
+# Generated security report
+security_report.txt
+
+# Debug and temporary files
+*.o
+*.obj
+*.pdb
+
+# VS Code local settings
+.vscode/
